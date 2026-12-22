@@ -1,18 +1,21 @@
-# 💫 About Me:
-I'm George Underwood, 18 years old, just finished my A-Levels and taking a gap year.<br>I'm currently learning python, C++ and hopefully soon SQL.<br>I'm currently working on developing my skills so I can design, code, test, and evaluate investment/trading strategies without relying on someone else's signals.<br>Current projects for the near future are creating a statistical arbitrage strategy and a monte-carlo simulation.
+# George Underwood
 
+I build trading and simulation projects in Python and C++. I'm on a gap year before starting a maths degree in 2027, and I'm interested in quantitative trading and research.
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:georgeunderwood11@icloud.com) 
+## Projects
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=G-Underwood&theme=city_lights&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=G-Underwood&theme=city_lights&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=G-Underwood&theme=city_lights&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+| Project | What it does | Built with | Status |
+|---|---|---|---|
+| Monte Carlo options pricer | Prices options by simulation, checked against Black-Scholes | Python: NumPy, Pandas, MatplotLib, Time | In progress |
+| Statistical arbitrage | Tests whether pairs that move together can be traded after costs | Python, mySQL | In progress |
+| Order book and market maker | Matching engine with a market maker that manages its inventory | C++ | Planned |
 
----
-[![](https://komarev.com/ghpvc/?username=G-Underwood&icon=0&color=0)](https://visitcount.itsvg.in)
+## Experience
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- Built a staff hub for a local business that brings client emails and WhatsApp messages into one inbox
+
+## Competitions
+
+## Contact
+
+[Email](mailto:georgeunderwood11@icloud.com)
