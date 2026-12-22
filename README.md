@@ -6,6 +6,7 @@ I build trading and simulation projects in Python and C++. I'm on a gap year bef
 
 | Project | What it does | Built with | Status |
 |---|---|---|---|
+| [Gravity simulator](https://github.com/G-Underwood/Simulation-Of-Gravity) | Simulates the Sun, Earth and Moon pulling on each other | Python: NumPy, Matplotlib | Working |
 | Monte Carlo options pricer | Prices options by simulation, checked against Black-Scholes | Python: NumPy, Pandas, MatplotLib, Time | In progress |
 | Statistical arbitrage | Tests whether pairs that move together can be traded after costs | Python, mySQL | In progress |
 | Order book and market maker | Matching engine with a market maker that manages its inventory | C++ | Planned |
@@ -13,8 +14,6 @@ I build trading and simulation projects in Python and C++. I'm on a gap year bef
 ## Experience
 
 - Built a staff hub for a local business that brings client emails and WhatsApp messages into one inbox
-
-## Competitions
 
 ## Contact
 
