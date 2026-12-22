@@ -1,6 +1,6 @@
 # George Underwood
 
-I build trading and simulation projects in Python and C++. I'm on a gap year before starting a maths degree in 2027, and I'm interested in quantitative trading and research.
+I build trading and simulation projects in Python, C++ and SQL. I'm on a gap year before starting a maths degree in 2027, and I'm interested in quantitative trading and research.
 
 ## Projects
 
